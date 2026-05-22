@@ -1,3 +1,5 @@
+![bets](./public/banner.svg)
+
 # BetMax - Betting Odds Comparison Platform
 
 A modern, full-featured betting odds comparison platform built with Next.js 15+, TypeScript, and Tailwind CSS.
