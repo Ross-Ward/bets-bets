@@ -1,0 +1,83 @@
+{
+  "sports": [
+    {
+      "id": "football",
+      "name": "Football",
+      "slug": "football",
+      "icon": "⚽",
+      "isPopular": true,
+      "leagues": []
+    }
+  ],
+  "leagues": [
+    {
+      "id": "premier-league",
+      "name": "Premier League",
+      "country": "England",
+      "sportId": "football",
+      "logo": "/leagues/premier-league.svg",
+      "isPopular": true
+    }
+  ],
+  "events": [
+    {
+      "id": "event-1",
+      "sportId": "football",
+      "leagueId": "premier-league",
+      "homeTeam": "Team A",
+      "awayTeam": "Team B",
+      "startTime": "2025-12-20T15:00:00Z",
+      "status": "scheduled",
+      "isLive": false,
+      "markets": [
+        {
+          "id": "market-1x2",
+          "name": "Full Time Result",
+          "key": "1x2",
+          "outcomes": [
+            {
+              "id": "outcome-1",
+              "name": "1",
+              "odds": 2.5,
+              "bookmakerId": "bet365",
+              "isBest": true
+            },
+            {
+              "id": "outcome-x",
+              "name": "X",
+              "odds": 3.0,
+              "bookmakerId": "bet365",
+              "isBest": true
+            },
+            {
+              "id": "outcome-2",
+              "name": "2",
+              "odds": 2.8,
+              "bookmakerId": "bet365",
+              "isBest": true
+            }
+          ]
+        }
+      ],
+      "bookmakers": [
+        {
+          "id": "bet365",
+          "name": "Bet365",
+          "logo": "/bookmakers/bet365.svg",
+          "affiliateUrl": "https://bet365.com",
+          "isActive": true
+        }
+      ]
+    }
+  ],
+  "bookmakers": [
+    {
+      "id": "bet365",
+      "name": "Bet365",
+      "logo": "/bookmakers/bet365.svg",
+      "affiliateUrl": "https://bet365.com",
+      "isActive": true
+    }
+  ],
+  "lastUpdated": "2025-12-19T12:00:00Z"
+}
